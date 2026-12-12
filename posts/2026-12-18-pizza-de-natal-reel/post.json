@@ -1,0 +1,37 @@
+{
+  "titulo": "Reel: Pizza de Natal",
+  "tipo": "Vídeo curto",
+  "quando": "2026-12-18T18:00",
+  "resumo": "A pizza decorada como árvore de Natal some em dez segundos. Versão em vídeo da tirinha do mesmo dia.",
+  "personagens": [
+    "Cammy",
+    "Ísis",
+    "Cleideane",
+    "Nano"
+  ],
+  "paineis": [
+    {
+      "titulo": "Cena 1",
+      "visual": "Na bancada da cozinha decorada para o Natal, a Cammy arruma folhas de manjericão e tomatinhos em forma de árvore de Natal em cima da pizza crua, com cuidado e orgulho.",
+      "fala": ""
+    },
+    {
+      "titulo": "Cena 2",
+      "visual": "A Ísis coloca uma estrela de massa no topo da árvore e espalha queijo ralado como neve. A Cleideane fotografa a pizza com o celular, toda orgulhosa.",
+      "fala": ""
+    },
+    {
+      "titulo": "Cena 3",
+      "visual": "Nano tira a pizza linda do forno e coloca na mesa. Corte rápido: dez segundos depois, a família está de bochecha cheia e no prato só sobrou a estrela. Nano olha para a câmera.",
+      "fala": "Nano: \"Árvore de Natal aqui em casa não dura nem até a ceia.\""
+    }
+  ],
+  "legenda": "Sextou com pizza de Natal. 🎄🍕 Durou menos que o pisca-pisca. Qual seria a pizza de Natal da sua casa? 👇 #famiglianotari #sextou #pizzacaseira #longafermentacao #natal #reels #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

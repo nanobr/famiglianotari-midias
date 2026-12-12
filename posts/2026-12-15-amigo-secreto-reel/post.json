@@ -1,0 +1,43 @@
+{
+  "titulo": "Reel: Amigo secreto",
+  "tipo": "Vídeo curto",
+  "quando": "2026-12-15T18:00",
+  "resumo": "O Jorge participa do amigo secreto da família e ganha um pote novo. Versão em vídeo da tirinha do mesmo dia.",
+  "personagens": [
+    "Cleideane",
+    "Cammy",
+    "Ísis",
+    "Nano",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Cena 1",
+      "visual": "Na mesa de jantar decorada para o Natal, a família tira papeizinhos de uma tigela. O Jorge (o pote de levain) dá um pulinho e um papelzinho gruda no levain dele. Todos olham surpresos.",
+      "fala": ""
+    },
+    {
+      "titulo": "Cena 2",
+      "visual": "A Cleideane abre o papel, vê o nome do Jorge e coça a cabeça. A Cammy responde dando de ombros.",
+      "fala": "Cleideane: \"O que se dá pra um fermento?\"\nCammy: \"Farinha?\""
+    },
+    {
+      "titulo": "Cena 3",
+      "visual": "A Ísis levanta a mão, empolgada, com um sorriso enorme. O Jorge solta bolhinhas de alegria.",
+      "fala": "Ísis: \"Um pijama!\""
+    },
+    {
+      "titulo": "Cena 4",
+      "visual": "Na troca de presentes, o Jorge ganha um pote novo e maior. Ele cresce de alegria, transborda e mela a mesa. Nano olha a bagunça e sorri.",
+      "fala": "Nano: \"Ele cresceu de emoção.\""
+    }
+  ],
+  "legenda": "Amigo secreto lá em casa tem participante especial. 🎁 E é o mais fácil de agradar: só pede farinha. 😂 O que você daria pro Jorge? 👇 #famiglianotari #levain #fermentacaonatural #amigosecreto #natal #reels #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

@@ -1,0 +1,42 @@
+{
+  "titulo": "Reel: Morcegos de Natal",
+  "tipo": "Vídeo curto",
+  "quando": "2026-12-13T18:00",
+  "resumo": "Nano pendura os panetones de cabeça pra baixo, e as meninas acham que são morcegos. Versão em vídeo da tirinha do mesmo dia.",
+  "personagens": [
+    "Nano",
+    "Ísis",
+    "Cammy",
+    "Cleideane"
+  ],
+  "paineis": [
+    {
+      "titulo": "Cena 1",
+      "visual": "À noite, na cozinha, Nano pendura os panetones de cabeça pra baixo em palitos, cantarolando. A Ísis espia pela porta e arregala os olhos, assustada.",
+      "fala": ""
+    },
+    {
+      "titulo": "Cena 2",
+      "visual": "No quarto escuro, a Ísis sacode a Cammy, que acorda sonolenta.",
+      "fala": "Ísis: \"Tem morcego na cozinha!\""
+    },
+    {
+      "titulo": "Cena 3",
+      "visual": "A Ísis e a Cammy entram na cozinha na ponta dos pés, com vassoura e lanterna. Nano se vira, segurando um panetone de cabeça pra baixo, e explica com calma.",
+      "fala": "Nano: \"É pra cúpula não desabar.\""
+    },
+    {
+      "titulo": "Cena 4",
+      "visual": "Na sala, a Ísis e a Cammy estão penduradas de cabeça pra baixo no sofá, com as pernas no encosto. A Cleideane chega e cai na risada.",
+      "fala": "Ísis e Cammy, juntas: \"A gente também quer ficar fofinha!\""
+    }
+  ],
+  "legenda": "Na cozinha da Famiglia, dezembro tem morcego. 🦇🎄 Spoiler: é panetone esfriando de cabeça pra baixo. Quem aí já sabia desse truque? 👇 #famiglianotari #panettone #lievitomadre #natal #reels #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}
