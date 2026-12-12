@@ -1,0 +1,10 @@
+{
+  "titulo": "TESTE: reel vindo do Drive (apagar depois)",
+  "tipo": "Vídeo curto",
+  "quando": "2026-12-20T18:00",
+  "resumo": "Post de teste para conferir se o painel traz o reel.mp4 de reels/2026-12-20-teste-drive/final no Drive. Não publica: Postar sozinho desligado.",
+  "paineis": [{ "titulo": "Cena 1", "visual": "Tela vermelha com TESTE DRIVE", "fala": "" }],
+  "legenda": "Teste, não publicar.",
+  "redes": ["Instagram", "Facebook", "TikTok"],
+  "autoPublicar": false
+}
