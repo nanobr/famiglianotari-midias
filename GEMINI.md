@@ -16,46 +16,46 @@ Não serve: imagem parada com zoom, "slideshow" de quadros ou desenho com cara d
 Você gera **só as cenas, uma por vez**. A montagem do vídeo final (juntar as cenas, trilha e cartão final
 com o logo) é feita pelo Claude depois.
 
-## Onde estão os roteiros
+## Onde está cada reel
 
-Cada reel tem a sua própria pasta no repositório público `nanobr/famiglianotari-midias`, terminada em
-`-reel`:
-
-```
-posts/AAAA-MM-DD-nome-do-post-reel/post.json
-```
-
-O que importa no `post.json`:
-
-| Campo         | O que é                                                        |
-| ------------- | -------------------------------------------------------------- |
-| `titulo`      | Nome do reel.                                                  |
-| `tipo`        | Sempre `Vídeo curto` num reel.                                 |
-| `quando`      | Data e hora da postagem (horário de São Paulo).                |
-| `resumo`      | A história em uma ou duas frases.                              |
-| `personagens` | Quem aparece.                                                  |
-| `paineis`     | Os momentos da história, em ordem: `visual` e as falas.        |
-
-Endereço direto de um arquivo (troque o nome da pasta):
+Tudo fica na pasta **famiglianotari** do Google Drive do Nano:
 
 ```
-https://raw.githubusercontent.com/nanobr/famiglianotari-midias/main/posts/AAAA-MM-DD-nome-do-post-reel/post.json
+famiglianotari/
+  automacao/
+    Instruções para o Gemini      (este guia)
+    Instruções para o ChatGPT
+    personagens/                  (stickers da família e logo, use como referência)
+  reels/
+    AAAA-MM-DD-nome-do-post/
+      Roteiro e prompts das cenas (roteiro, falas e o prompt pronto de cada cena)
+      imagens/                    (imagens da tirinha feitas no ChatGPT, quando houver)
+      cenas/                      (onde você salva as cenas prontas)
+      final/                      (o Claude grava aqui o reel.mp4 montado)
 ```
 
-Quando o reel conta a mesma história de uma tirinha, a pasta da tirinha (o mesmo nome sem `-reel`) pode
-ter as imagens dela (`slide-1.jpg`, `tirinha.png`). Use-as como referência de cenário e enquadramento.
+O documento **Roteiro e prompts das cenas** já traz:
 
-### Se você não conseguir abrir o GitHub
+- a data e o horário da postagem;
+- o roteiro, cena por cena, com as falas exatas;
+- o prompt de cada cena, em inglês, pronto para usar (um por pedido).
 
-Peça ao Nano para colar o roteiro aqui. No painel da Famiglianotari, ele abre o conteúdo do dia, aba
-**Prompts**, e copia o roteiro. Nunca adivinhe um roteiro que você não leu.
+Se as imagens da tirinha estiverem em `imagens/`, use-as como referência de cenário, roupas e
+enquadramento, junto com os stickers de `automacao/personagens/`.
+
+O roteiro original também fica no GitHub, em `nanobr/famiglianotari-midias`, na pasta
+`posts/AAAA-MM-DD-nome-do-post-reel/post.json`. Se o Drive e o GitHub estiverem diferentes, vale o
+GitHub; avise o Nano.
+
+Se você não conseguir abrir a pasta, peça ao Nano para colar o documento aqui. Nunca adivinhe um roteiro
+que você não leu.
 
 ## Estilo (fixo)
 
 - **Chibi 3D, estilo animação Pixar:** cabeças grandes, corpos pequenos e arredondados, olhos grandes e
   expressivos, pele e tecidos com textura macia, iluminação quente de fim de tarde, cores vivas.
-- **Os personagens são os dos stickers da família.** O Nano anexa os stickers; se não vieram, peça antes
-  de começar. Rosto, cabelo, óculos e roupa precisam ficar iguais aos stickers em todas as cenas. Os
+- **Os personagens são os dos stickers da família.** Eles estão em `automacao/personagens/` no Drive; se não
+  conseguir abri-los, peça ao Nano para anexar antes de começar. Rosto, cabelo, óculos e roupa precisam ficar iguais aos stickers em todas as cenas. Os
   stickers são 2D: a versão 3D tem que ser claramente a mesma pessoa.
 - **Formato:** vertical 9:16, 1080 × 1920. Personagens enquadrados no centro, com espaço em cima e
   embaixo (as redes cobrem as bordas com botões).
@@ -148,8 +148,9 @@ No subtitles, no captions, no text or letters on screen.
 
 ## Como gerar, passo a passo
 
-1. Leia o roteiro inteiro e divida em cenas pela regra acima. Mostre ao Nano a lista de cenas, uma linha
-   por cena com o que acontece e as falas, antes de gerar.
+1. Leia o documento **Roteiro e prompts das cenas** inteiro. As cenas já vêm divididas pela regra acima e
+   com o prompt pronto: use esses prompts. Só escreva um prompt novo, pelo modelo acima, se o Nano mudar
+   o roteiro.
 2. Com os stickers anexados, gere primeiro uma **ficha dos personagens** do episódio em chibi 3D, lado a
    lado, de corpo inteiro. Mostre ao Nano. Faça todo o resto na mesma conversa, assim os personagens
    continuam iguais.
@@ -168,9 +169,8 @@ No subtitles, no captions, no text or letters on screen.
 
 ## Entrega
 
-- Entregue as cenas em MP4, numeradas na ordem: `cena-1.mp4`, `cena-2.mp4`…
-- O Nano coloca as cenas na subpasta `cenas/` da pasta do reel:
-  `posts/AAAA-MM-DD-nome-do-post-reel/cenas/cena-1.mp4`. As cenas **nunca** vão direto na pasta do reel:
-  o painel posta o primeiro vídeo que encontrar ali.
-- O Claude junta as cenas, coloca a trilha e o cartão final com o logo, e grava `reel.mp4` na pasta do
-  reel. Com o `reel.mp4` lá, o painel agenda o reel no Buffer para o horário do campo `quando`.
+- Salve as cenas em MP4 na subpasta `cenas/` do reel, numeradas na ordem: `cena-1.mp4`,
+  `cena-2.mp4`…
+- Se você não conseguir salvar no Drive, entregue as cenas na conversa e o Nano coloca em `cenas/`.
+- Depois, o Claude junta as cenas, coloca a trilha e o cartão final com o logo, e grava `reel.mp4` em
+  `final/`. O reel pronto vai para o painel, que agenda no Buffer para o horário da postagem.
