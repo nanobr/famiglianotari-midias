@@ -1,0 +1,20 @@
+{
+  "titulo": "Fato: o pandoro",
+  "tipo": "Curiosidade",
+  "quando": "2026-12-16T08:00",
+  "resumo": "Imagem: ilustração chibi da Cammy no time pandoro e da Ísis no time panetone, ou uma foto dos dois lado a lado.",
+  "personagens": [
+    "Cammy",
+    "Ísis"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência).\nCena: lado a lado, a Cammy segura um pandoro (bolo em forma de estrela de oito pontas, coberto de açúcar de confeiteiro) com uma faixa \"Time pandoro\", e a Ísis abraça um panetone com uma faixa \"Time panetone\". As duas se encaram em clima de disputa divertida. Fundo natalino.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "O panetone tem um primo de Verona: o pandoro. ⭐ Ele foi patenteado em 1894 pelo confeiteiro Domenico Melegatti, com esse formato de estrela de oito pontas e sem nenhuma fruta. É só massa amarelinha de ovo e manteiga, coberta de açúcar de confeiteiro que imita neve. Na Itália, o Natal se divide em dois times. Panetone ou pandoro? 👇 #famiglianotari #pandoro #panettone #natal #fermentacaonatural #cozinhaitaliana",
+  "legendaCurta": "O primo do panetone nasceu em Verona: o pandoro, patenteado em 1894 em forma de estrela de 8 pontas ⭐ Time panetone ou pandoro? 👇 #famiglianotari #pandoro #panettone #natal",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

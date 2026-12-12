@@ -1,0 +1,38 @@
+{
+  "titulo": "Tirinha: Pizza de Natal",
+  "tipo": "Tirinha",
+  "quando": "2026-12-18T08:00",
+  "resumo": "A pizza decorada como árvore de Natal some em dez segundos. (Também tem reel.)",
+  "personagens": [
+    "Cammy",
+    "Ísis",
+    "Cleideane",
+    "Nano"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "A Cammy arruma manjericão e tomatinhos em forma de árvore de Natal em cima da pizza.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "A Ísis coloca uma estrela de massa no topo e queijo de neve, e a Cleideane fotografa toda orgulhosa.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "A pizza sai linda do forno, e dez segundos depois só sobra a estrela. Nano: \"Árvore de Natal aqui em casa não dura nem até a ceia.\"",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência).\nCenário: cozinha de casa com forno de pizza, bancada com farinha e decoração de Natal.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. A Cammy arruma manjericão e tomatinhos em forma de árvore de Natal em cima da pizza.\n2. A Ísis coloca uma estrela de massa no topo e queijo de neve, e a Cleideane fotografa toda orgulhosa.\n3. A pizza sai linda do forno, e dez segundos depois só sobra a estrela. Nano: \"Árvore de Natal aqui em casa não dura nem até a ceia.\"",
+  "legenda": "Sextou com pizza de Natal. 🎄🍕 Durou menos que o pisca-pisca. Qual seria a pizza de Natal da sua casa? 👇 #famiglianotari #sextou #pizzacaseira #longafermentacao #natal #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

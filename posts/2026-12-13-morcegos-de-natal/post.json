@@ -1,0 +1,38 @@
+{
+  "titulo": "Tirinha: Morcegos de Natal",
+  "tipo": "Tirinha",
+  "quando": "2026-12-13T08:00",
+  "resumo": "Nano pendura os panetones de cabeça pra baixo, e as meninas acham que são morcegos. (Também tem reel.)",
+  "personagens": [
+    "Nano",
+    "Ísis",
+    "Cammy",
+    "Cleideane"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "À noite, na cozinha, Nano pendura os panetones de cabeça pra baixo nos palitos. A Ísis espia pela porta, assustada.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "A Ísis acorda a Cammy. Ísis: \"Tem morcego na cozinha!\" As duas aparecem com vassoura e lanterna.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "Nano explica: \"É pra cúpula não desabar.\" No fim, a Ísis e a Cammy estão penduradas de cabeça pra baixo no sofá: \"A gente também quer ficar fofinha!\" A Cleideane ri.",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência).\nCenário: cozinha aconchegante de casa à noite, com panetones esfriando pendurados de cabeça pra baixo; sala com sofá no último quadro.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. À noite, na cozinha, Nano pendura os panetones de cabeça pra baixo nos palitos. A Ísis espia pela porta, assustada.\n2. A Ísis acorda a Cammy. Ísis: \"Tem morcego na cozinha!\" As duas aparecem com vassoura e lanterna.\n3. Nano explica: \"É pra cúpula não desabar.\" No fim, a Ísis e a Cammy estão penduradas de cabeça pra baixo no sofá: \"A gente também quer ficar fofinha!\" A Cleideane ri.",
+  "legenda": "Na cozinha da Famiglia, dezembro tem morcego. 🦇🎄 Spoiler: é panetone esfriando de cabeça pra baixo. Quem aí já sabia desse truque? 👇 #famiglianotari #panettone #lievitomadre #natal #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}
