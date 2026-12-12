@@ -173,5 +173,5 @@ No subtitles, no captions, no text or letters on screen.
   `cena-2.mp4`…
 - Se você não conseguir salvar no Drive, entregue as cenas na conversa e o Nano coloca em `cenas/`.
 - Depois, o Claude junta as cenas, coloca a trilha e o cartão final com o logo, e grava `reel.mp4` em
-  `final/`. O Nano baixa o `reel.mp4` de `final/` e sobe no painel, no conteúdo do reel, aba **Voz e
-  arquivos**. O painel agenda no Buffer para o horário da postagem.
+  `final/`. O painel traz o `reel.mp4` de `final/` sozinho (confere a pasta a cada 30 minutos) e
+  agenda no Buffer para o horário da postagem. Ninguém precisa baixar nem subir o vídeo.
