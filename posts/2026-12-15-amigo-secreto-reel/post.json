@@ -1,38 +1,70 @@
 {
-  "titulo": "Reel: Amigo secreto",
+  "titulo": "Reel: Amigo Secreto da Fermentação",
   "tipo": "Vídeo curto",
-  "quando": "2026-12-15T18:00",
-  "resumo": "O Jorge participa do amigo secreto da família e ganha um pote novo. Versão em vídeo da tirinha do mesmo dia.",
+  "quando": "2026-12-19T18:00",
+  "resumo": "Amigo secreto da casa inclui os potes. O Jorge tira a Biga de novo e dá a ela uma agenda 2027, sabendo que a Biga dura 48 horas. Roteiro do Nano, em 10 cenas.",
   "personagens": [
     "Cleideane",
     "Cammy",
     "Ísis",
     "Nano",
-    "Jorge"
+    "Jorge",
+    "Biga",
+    "Poolish"
   ],
   "paineis": [
     {
       "titulo": "Cena 1",
-      "visual": "Na mesa de jantar decorada para o Natal, a família tira papeizinhos de uma tigela. O Jorge (o pote de levain) dá um pulinho e um papelzinho gruda no levain dele. Todos olham surpresos.",
-      "fala": ""
+      "visual": "Na cozinha, com a árvore de Natal ao fundo, a Cleideane segura uma tigela de papeizinhos. Na bancada estão o Jorge, o Poolish (sonolento) e uma Biga nova, de óculos escuros e gorrinho de Papai Noel. A Cammy olha para os potes, desconfiada.",
+      "fala": "Cleideane: \"Esse ano o amigo secreto é com todo mundo da casa.\"\nCammy: \"Todo mundo… inclusive os potes?\""
     },
     {
       "titulo": "Cena 2",
-      "visual": "A Cleideane abre o papel, vê o nome do Jorge e coça a cabeça. A Cammy responde dando de ombros.",
-      "fala": "Cleideane: \"O que se dá pra um fermento?\"\nCammy: \"Farinha?\""
+      "visual": "O Jorge lê o papelzinho e borbulha nervoso. A Biga cumprimenta, toda tranquila.",
+      "fala": "Jorge: \"Tirei… a Biga.\"\nBiga: \"Ciao!\""
     },
     {
       "titulo": "Cena 3",
-      "visual": "A Ísis levanta a mão, empolgada, com um sorriso enorme. O Jorge solta bolhinhas de alegria.",
-      "fala": "Ísis: \"Um pijama!\""
+      "visual": "O Jorge, nervoso, reclama. A Biga responde, tranquila.",
+      "fala": "Jorge: \"Você de novo?!\"\nBiga: \"Outra, caro. A de novembro virou pizza.\""
     },
     {
       "titulo": "Cena 4",
-      "visual": "Na troca de presentes, o Jorge ganha um pote novo e maior. Ele cresce de alegria, transborda e mela a mesa. Nano olha a bagunça e sorri.",
-      "fala": "Nano: \"Ele cresceu de emoção.\""
+      "visual": "A Ísis entrega ao Poolish um travesseirinho embrulhado. O Poolish boceja.",
+      "fala": "Ísis: \"Ele só quer dormir mesmo.\"\nPoolish: \"Melhor presente… zzz\""
+    },
+    {
+      "titulo": "Cena 5",
+      "visual": "O Nano dá um avental para a Cleideane.",
+      "fala": "Cleideane: \"Ano passado também foi avental.\"\nNano: \"Mas esse tem bolso pra farinha, amor.\""
+    },
+    {
+      "titulo": "Cena 6",
+      "visual": "A Cammy dá ao Nano uma caneca escrita \"NÃO MEXE NA MASSA\".",
+      "fala": "Cammy: \"Agora você não precisa mais gritar. Tá escrito.\""
+    },
+    {
+      "titulo": "Cena 7",
+      "visual": "O Jorge entrega um pacote caprichado, com laço feito de massa. A Biga abre e encontra uma agenda 2027.",
+      "fala": "Biga: \"Que gentil!\""
+    },
+    {
+      "titulo": "Cena 8",
+      "visual": "A Cammy cochicha para o Jorge.",
+      "fala": "Cammy: \"Jorge… a Biga dura 48 horas.\"\nJorge: \"Eu sei.\""
+    },
+    {
+      "titulo": "Cena 9",
+      "visual": "A Biga abre a agenda na primeira página e escreve: \"Amanhã: virar pizza ✔\".",
+      "fala": "Biga: \"Pronto. Ano resolvido.\""
+    },
+    {
+      "titulo": "Cena 10",
+      "visual": "Ceia com pizza na mesa e a agenda aberta na bancada. O Jorge olha para ela, com os olhos marejados. A Ísis estranha.",
+      "fala": "Ísis: \"Jorge, você tá chorando?\"\nJorge: \"É condensação.\""
     }
   ],
-  "legenda": "Amigo secreto lá em casa tem participante especial. 🎁 E é o mais fácil de agradar: só pede farinha. 😂 O que você daria pro Jorge? 👇 #famiglianotari #levain #fermentacaonatural #amigosecreto #natal #reels #humor",
+  "legenda": "O Jorge sabe dar presente com indireta. 🎁🍕 Quem aí também faz amigo secreto com os potes da geladeira? #famiglianotari #amigosecreto #levain #biga #natal",
   "redes": [
     "Instagram",
     "Facebook",
