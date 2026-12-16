@@ -1,0 +1,38 @@
+{
+  "titulo": "Tirinha: Cartinha pro Papai Noel",
+  "tipo": "Tirinha",
+  "quando": "2026-12-21T08:00",
+  "resumo": "A família escreve cartinhas pro Papai Noel, e a do Jorge é uma lista de farinhas.",
+  "personagens": [
+    "Ísis",
+    "Cammy",
+    "Nano",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "A Ísis escreve a cartinha dela. Ísis: \"Querido Papai Noel, quero uma boneca.\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "A Cammy espia a cartinha do Jorge, que é uma lista: \"Farinha. Farinha integral. Farinha de centeio.\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "O Nano, emocionado: \"Finalmente alguém nessa casa que pede o que já tem no armário.\"",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCenário: sala decorada para o Natal, mesa com papel e lápis de cor, árvore de Natal ao fundo.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. A Ísis escreve a cartinha dela. Ísis: \"Querido Papai Noel, quero uma boneca.\"\n2. A Cammy espia a cartinha do Jorge, que é uma lista: \"Farinha. Farinha integral. Farinha de centeio.\"\n3. O Nano, emocionado: \"Finalmente alguém nessa casa que pede o que já tem no armário.\"",
+  "legenda": "O Jorge também escreveu pro Papai Noel. 🎅✉ E o pedido dele cabe num saco de 5 kg. O que você pediu esse ano? 👇 #famiglianotari #levain #fermentacaonatural #natal #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

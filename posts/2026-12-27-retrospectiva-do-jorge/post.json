@@ -1,0 +1,39 @@
+{
+  "titulo": "Tirinha: Retrospectiva do Jorge",
+  "tipo": "Tirinha",
+  "quando": "2026-12-27T08:00",
+  "resumo": "Na retrospectiva do ano da família, o Jorge aparece em todas as fotos.",
+  "personagens": [
+    "Nano",
+    "Cleideane",
+    "Cammy",
+    "Ísis",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "Na TV, fotos das pizzas e pães do ano.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "O Jorge aparece em todas. Ísis: \"O Jorge tá em todas!\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "O Jorge, de olhos marejados: \"Foi um ano de muito crescimento.\" Nano: \"Literalmente.\"",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCenário: sala de casa, a família no sofá vendo na TV a \"Retrospectiva 2026 da Famiglia\".\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. Na TV, fotos das pizzas e pães do ano.\n2. O Jorge aparece em todas. Ísis: \"O Jorge tá em todas!\"\n3. O Jorge, de olhos marejados: \"Foi um ano de muito crescimento.\" Nano: \"Literalmente.\"",
+  "legenda": "2026 foi um ano de crescimento por aqui. 🫙✨ Obrigado por fermentar com a gente! Qual foi a melhor fornada do seu ano? 👇 #famiglianotari #levain #retrospectiva #fermentacaonatural #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

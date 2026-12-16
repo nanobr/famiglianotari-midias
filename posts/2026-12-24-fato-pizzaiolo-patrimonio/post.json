@@ -1,0 +1,19 @@
+{
+  "titulo": "Fato: pizzaiolo é patrimônio da humanidade",
+  "tipo": "Curiosidade",
+  "quando": "2026-12-24T08:00",
+  "resumo": "Imagem: ilustração chibi do Nano de avental abrindo um disco de massa, com troféu e confete.",
+  "personagens": [
+    "Nano"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Nano (pai, use o sticker anexado como referência).\nCena: o Nano de avental com o logo \"Famiglia Notari\" abrindo um disco de massa, com um troféu e confete ao fundo.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "Em dezembro de 2017, a UNESCO reconheceu a arte do pizzaiolo napolitano como patrimônio cultural imaterial da humanidade. 🍕🏛 O que entrou na lista foi o saber fazer: abrir a massa à mão, o giro no ar e o forno a lenha, passados de geração em geração. Feliz véspera de Natal, de uma família que leva isso a sério! 👇 #famiglianotari #pizzanapoletana #unesco #longafermentacao #natal",
+  "legendaCurta": "Desde 2017, a arte do pizzaiolo napolitano é patrimônio cultural imaterial da humanidade pela UNESCO 🍕🏛 Feliz véspera de Natal! 👇 #famiglianotari #pizzanapoletana #unesco #natal",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

@@ -1,0 +1,38 @@
+{
+  "titulo": "Tirinha: As pegadas do Papai Noel",
+  "tipo": "Tirinha",
+  "quando": "2026-12-25T08:00",
+  "resumo": "O panetone do Papai Noel some de madrugada e deixa pegadas de farinha.",
+  "personagens": [
+    "Ísis",
+    "Nano",
+    "Cleideane",
+    "Cammy"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "Na véspera, a Ísis deixa panetone e leite pro Papai Noel.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "De madrugada, uma sombra comilona pega a fatia; é o Nano de pijama.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "De manhã, migalhas e pegadas de farinha. Ísis: \"O Papai Noel também faz pão!\" O Nano disfarça de bigode branco de farinha, e a Cleideane e a Cammy seguram o riso.",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência).\nCenário: sala de casa com árvore de Natal.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. Na véspera, a Ísis deixa panetone e leite pro Papai Noel.\n2. De madrugada, uma sombra comilona pega a fatia; é o Nano de pijama.\n3. De manhã, migalhas e pegadas de farinha. Ísis: \"O Papai Noel também faz pão!\" O Nano disfarça de bigode branco de farinha, e a Cleideane e a Cammy seguram o riso.",
+  "legenda": "Feliz Natal da Famiglia Notari! 🎄❤ Aqui em casa o Papai Noel deixa pegada de farinha. Quem comeu o panetone do Papai Noel na sua casa? 👇 #famiglianotari #natal #feliznatal #panettone #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

@@ -1,0 +1,19 @@
+{
+  "titulo": "Fato: quem faz o azedinho",
+  "tipo": "Curiosidade",
+  "quando": "2026-12-22T08:00",
+  "resumo": "Imagem: ilustração chibi do Jorge de mãos dadas com uma levedura e um lactobacilo.",
+  "personagens": [
+    "Jorge"
+  ],
+  "promptChatgpt": "Ilustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCena: o Jorge de mãos dadas com uma levedura redondinha e um lactobacilo em forma de bastão, numa bancada com um pão de levain cortado.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "O levain não é um ser só, é uma parceria. 🤝🦠 As leveduras fazem o gás que cresce a massa, e as bactérias láticas fazem os ácidos lático e acético, que dão o sabor azedinho. Por isso o pão de fermentação natural tem um gosto que o fermento de pacote não dá. Você gosta do seu pão mais azedinho ou mais suave? 👇 #famiglianotari #levain #fermentacaonatural #sourdough #paocaseiro",
+  "legendaCurta": "No levain, as leveduras fazem o gás e as bactérias láticas fazem o azedinho 🤝🦠 Mais azedinho ou mais suave? 👇 #famiglianotari #levain #fermentacaonatural #sourdough",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

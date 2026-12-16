@@ -1,0 +1,39 @@
+{
+  "titulo": "Tirinha: A lista da ceia",
+  "tipo": "Tirinha",
+  "quando": "2026-12-23T08:00",
+  "resumo": "Cada um acrescenta uma massa na lista da ceia, e a ceia vira padaria.",
+  "personagens": [
+    "Cleideane",
+    "Nano",
+    "Cammy",
+    "Ísis",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "A Cleideane escreve a lista da ceia. Cleideane: \"Peru, farofa, salpicão…\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "Nano: \"E pizza!\" Cammy: \"E pão!\" Ísis: \"E panetone!\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "A lista só tem massa. Cleideane: \"Isso não é ceia, é uma padaria!\" Jorge, orgulhoso: \"Então eu sou o chef.\"",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCenário: cozinha de casa decorada para o Natal, com a lista da ceia presa na geladeira.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. A Cleideane escreve a lista da ceia. Cleideane: \"Peru, farofa, salpicão…\"\n2. Nano: \"E pizza!\" Cammy: \"E pão!\" Ísis: \"E panetone!\"\n3. A lista só tem massa. Cleideane: \"Isso não é ceia, é uma padaria!\" Jorge, orgulhoso: \"Então eu sou o chef.\"",
+  "legenda": "Ceia de Natal lá em casa tem cardápio democrático. 🎄🍕🍞 Qual prato não pode faltar na sua? 👇 #famiglianotari #ceiadenatal #pizzacaseira #levain #natal #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}
