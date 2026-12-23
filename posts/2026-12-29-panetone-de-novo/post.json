@@ -1,0 +1,36 @@
+{
+  "titulo": "Tirinha: Panetone de novo?",
+  "tipo": "Tirinha",
+  "quando": "2026-12-29T08:00",
+  "resumo": "Depois do Natal, todo dia tem panetone, até na pizza.",
+  "personagens": [
+    "Ísis",
+    "Nano"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "Dia 26 (calendário na parede marcando 26): na mesa, rabanada de panetone.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "Dia 27 (calendário na parede marcando 27): na mesa, pudim de panetone.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "Ísis: \"Pai, tem alguma coisa que não seja panetone?\" O Nano entrega uma pizza coberta de frutas cristalizadas.",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Ísis (filha caçula, use o sticker anexado como referência), Nano (pai, use o sticker anexado como referência).\nCenário: cozinha de casa com caixas de panetone empilhadas.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. Dia 26 (calendário na parede marcando 26): na mesa, rabanada de panetone.\n2. Dia 27 (calendário na parede marcando 27): na mesa, pudim de panetone.\n3. Ísis: \"Pai, tem alguma coisa que não seja panetone?\" O Nano entrega uma pizza coberta de frutas cristalizadas.",
+  "legenda": "Aqui em casa o panetone não acaba, só muda de forma. 🎄🍕 Qual foi o destino do panetone que sobrou aí? 👇 #famiglianotari #panettone #posnatal #pizzacaseira #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

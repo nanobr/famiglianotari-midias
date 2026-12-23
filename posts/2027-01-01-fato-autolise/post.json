@@ -1,0 +1,19 @@
+{
+  "titulo": "Fato: autólise",
+  "tipo": "Curiosidade",
+  "quando": "2027-01-01T08:00",
+  "resumo": "Imagem: ilustração chibi do Jorge numa rede ao lado de uma tigela de massa.",
+  "personagens": [
+    "Jorge"
+  ],
+  "promptChatgpt": "Ilustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCena: o Jorge descansando numa rede ao lado de uma tigela de massa.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "O padeiro francês Raymond Calvel criou a autólise: misturar só farinha e água e deixar descansar antes do fermento e do sal. Primeiro dia do ano: até a massa descansa antes de trabalhar. 😴 #famiglianotari #autolise #levain #fermentacaonatural #curiosidade",
+  "legendaCurta": "A autólise, criada por Raymond Calvel: só farinha e água descansando antes do fermento e do sal. Até a massa descansa no primeiro dia do ano. 😴 #famiglianotari #autolise #levain",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

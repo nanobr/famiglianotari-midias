@@ -1,0 +1,20 @@
+{
+  "titulo": "Fato: bolo-rei",
+  "tipo": "Curiosidade",
+  "quando": "2027-01-03T08:00",
+  "resumo": "Imagem: ilustração chibi da Cammy segurando a fava do bolo-rei, com a Ísis rindo.",
+  "personagens": [
+    "Cammy",
+    "Ísis"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência).\nCena: a Cammy segurando a fava que achou no bolo-rei, e a Ísis rindo ao lado, com o bolo-rei na mesa.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "Em Portugal, o bolo-rei vai do Natal ao Dia de Reis, e quem acha a fava paga o bolo do ano seguinte. Achou a fava? Já sabe quem compra o próximo. 👑 #famiglianotari #bolorei #diadereis #curiosidade",
+  "legendaCurta": "Em Portugal, quem acha a fava do bolo-rei paga o do ano seguinte. Já sabe quem compra o próximo. 👑 #famiglianotari #bolorei #diadereis",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

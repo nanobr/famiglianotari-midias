@@ -1,0 +1,36 @@
+{
+  "titulo": "Tirinha: O Jorge volta das férias",
+  "tipo": "Tirinha",
+  "quando": "2027-01-02T08:00",
+  "resumo": "O Nano reidrata os flocos de levain, e o Jorge volta das férias com preguiça. Fecha a história dos flocos de 26/12.",
+  "personagens": [
+    "Nano",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "O Nano abre o pote de flocos. Nano: \"Hora de acordar o Jorge.\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "O Nano junta água e farinha aos flocos, e aparecem bolhinhas.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "O Jorge se espreguiça, de óculos escuros: \"Já é 2027? Me acorda no Carnaval.\"",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCenário: cozinha de casa, com o potinho de flocos secos de levain na bancada.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. O Nano abre o pote de flocos. Nano: \"Hora de acordar o Jorge.\"\n2. O Nano junta água e farinha aos flocos, e aparecem bolhinhas.\n3. O Jorge se espreguiça, de óculos escuros: \"Já é 2027? Me acorda no Carnaval.\"",
+  "legenda": "O Jorge tirou férias em flocos e voltou com preguiça. 🫙😎 Seu fermento já voltou das férias? 👇 #famiglianotari #levain #fermentacaonatural #sourdough #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

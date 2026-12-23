@@ -1,0 +1,23 @@
+{
+  "titulo": "Fato: companheiro",
+  "tipo": "Curiosidade",
+  "quando": "2026-12-28T08:00",
+  "resumo": "Imagem: ilustração chibi da família inteira em volta de um pão de levain, cada um com uma fatia.",
+  "personagens": [
+    "Nano",
+    "Cleideane",
+    "Cammy",
+    "Ísis",
+    "Jorge"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Nano (pai, use o sticker anexado como referência), Cleideane (mãe, use o sticker anexado como referência), Cammy (filha ruiva, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCena: a família inteira em volta de um pão de levain, cada um com uma fatia.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "\"Companheiro\" vem do latim com + panis: quem divide o pão. Obrigado por dividir o pão com a gente em 2026. Quem é o seu companheiro de fornada? 👇 #famiglianotari #levain #fermentacaonatural #paocaseiro #curiosidade",
+  "legendaCurta": "\"Companheiro\" vem do latim com + panis: quem divide o pão. Quem é o seu companheiro de fornada? 👇 #famiglianotari #levain #fermentacaonatural",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}
