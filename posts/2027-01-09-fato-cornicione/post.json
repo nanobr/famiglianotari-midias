@@ -1,0 +1,19 @@
+{
+  "titulo": "Fato: cornicione",
+  "tipo": "Curiosidade",
+  "quando": "2027-01-09T08:00",
+  "resumo": "Imagem: ilustração chibi do Nano de avental mostrando a borda alta de uma pizza.",
+  "personagens": [
+    "Nano"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Nano (pai, use o sticker anexado como referência).\nCena: o Nano de avental com o logo Famiglia Notari, mostrando orgulhoso a borda alta e macia de uma pizza napoletana.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "A borda da pizza napoletana tem nome: cornicione. Pela regra da AVPN, ela fica alta, macia e com 1 a 2 cm. Você come a borda ou deixa no prato? 👇 #famiglianotari #cornicione #pizzanapoletana #curiosidade",
+  "legendaCurta": "A borda da napoletana se chama cornicione: alta, macia e com 1 a 2 cm, pela regra da AVPN. Come ou deixa? 👇 #famiglianotari #cornicione #pizzanapoletana",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

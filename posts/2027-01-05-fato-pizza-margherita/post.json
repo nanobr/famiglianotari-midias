@@ -1,0 +1,19 @@
+{
+  "titulo": "Fato: pizza Margherita",
+  "tipo": "Curiosidade",
+  "quando": "2027-01-05T08:00",
+  "resumo": "Imagem: ilustração chibi da Ísis com uma coroa de papel diante de uma pizza Margherita.",
+  "personagens": [
+    "Ísis"
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nIlustração em estilo chibi, cores vivas, traço limpo, formato vertical 4:5.\nPersonagens: Ísis (filha caçula, use o sticker anexado como referência).\nCena: a Ísis com uma coroa de papel na cabeça, diante de uma pizza Margherita (tomate, muçarela e manjericão) na mesa.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.",
+  "legenda": "Conta a tradição que, em 1889, o pizzaiolo Raffaele Esposito fez para a rainha Margherita uma pizza com tomate, muçarela e manjericão, as cores da Itália. Ganhou o nome dela. 🍕👑 #famiglianotari #margherita #pizza #curiosidade",
+  "legendaCurta": "Conta a tradição que a Margherita, de 1889, ganhou o nome da rainha: tomate, muçarela e manjericão, as cores da Itália. 🍕👑 #famiglianotari #margherita #pizza",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}

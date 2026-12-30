@@ -1,0 +1,37 @@
+{
+  "titulo": "Tirinha: O pão tem orelha",
+  "tipo": "Tirinha",
+  "quando": "2027-01-10T08:00",
+  "resumo": "A Ísis descobre que o pão tem orelha e fica com medo de ele ter ouvido.",
+  "personagens": [
+    "Nano",
+    "Ísis",
+    "Jorge"
+  ],
+  "paineis": [
+    {
+      "titulo": "Quadro 1",
+      "visual": "O Nano tira do forno um pão de levain com a orelha bem aberta.",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 2",
+      "visual": "Ísis: \"Pai, o pão tem orelha?\" Nano: \"Tem sim, filha.\"",
+      "fala": ""
+    },
+    {
+      "titulo": "Quadro 3",
+      "visual": "A Ísis cochicha para o pão: \"Então ele ouviu que a gente vai comer ele?\" O Jorge fica de olhos arregalados.",
+      "fala": ""
+    }
+  ],
+  "promptChatgpt": "Anexe o sticker de cada personagem junto com o prompt para manter os rostos iguais.\n\nTirinha em estilo chibi, cores vivas, traço limpo, formato vertical 4:5, 3 quadros empilhados com bordas arredondadas. Balões de fala em português, letras grandes e legíveis.\nPersonagens: Nano (pai, use o sticker anexado como referência), Ísis (filha caçula, use o sticker anexado como referência), Jorge (o fermento natural da casa: pote de vidro com levain cremoso e borbulhante, com carinha fofa).\nCenário: cozinha de casa num domingo, com o forno aberto e o Jorge no pote sobre a bancada.\nLogo \"Famiglia Notari\" sempre no rodapé da tirinha e, quando a cena pedir, também dentro dos desenhos.\nQuadros:\n1. O Nano tira do forno um pão de levain com a orelha bem aberta.\n2. Ísis: \"Pai, o pão tem orelha?\" Nano: \"Tem sim, filha.\"\n3. A Ísis cochicha para o pão: \"Então ele ouviu que a gente vai comer ele?\" O Jorge fica de olhos arregalados.",
+  "legenda": "Pão de levain tem orelha, e agora tem segredo também. 🍞👂 #famiglianotari #levain #paocaseiro #tirinha #humor",
+  "redes": [
+    "Instagram",
+    "Facebook",
+    "TikTok"
+  ],
+  "imagens": 1,
+  "autoPublicar": true
+}
